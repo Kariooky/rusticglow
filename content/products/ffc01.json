@@ -1,0 +1,21 @@
+{
+  "name": "FFC01",
+  "slug": "ffc01",
+  "tagline": "Multi-functional wood cook stove with integrated baking oven and cooktop",
+  "material": "Heavy-Duty Steel with 6.0mm Top Plate and 25mm Vermiculite Lining",
+  "weight": "121kg (Net) / 136kg (Gross)",
+  "dimensions": "H 865mm x W 975mm x D 645mm",
+  "efficiency": "86% (9.7kW Nominal Heat Input)",
+  "roomSize": "Up to 100m²",
+  "fuelType": "Wood Log",
+  "type": "Freestanding Wood Cook Stove with Oven",
+  "description": "The FFC01 is a high-efficiency multi-functional wood stove engineered to provide both substantial home heating and complete culinary versatility. Capable of warming spaces up to 100m² at an impressive 86% efficiency rating, it features a heavy-duty 6.0mm thick top cooking plate alongside a spacious, dedicated glass-front baking oven. Lined with 25mm vermiculite boards for superior heat retention and clean combustion, it seamlessly blends traditional wood-fired cooking with modern residential heating performance.",
+  "features": [
+    "High 86% thermal efficiency delivering 9.7kW nominal heat input for rooms up to 100m²",
+    "Integrated spacious baking oven (429mm x 459mm x 319mm) with a clear viewing window",
+    "Heavy-duty 6.0mm thick furnace top cover engineered for direct stovetop cooking",
+    "25mm vermiculite firebox lining ensuring optimal heat retention and clean burning",
+    "Standard 150mm top exhaust outlet and lower storage compartment for convenient utility"
+  ],
+  "images": ["/images/products/ffc01.png"]
+}
