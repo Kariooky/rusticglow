@@ -1,5 +1,6 @@
 'use client'
 import Link from 'next/link'
+import type { MouseEvent } from 'react'
 import { generalEnquiryLink, serviceEnquiryLink } from '@/lib/whatsapp'
 
 export default function Footer() {
@@ -106,14 +107,26 @@ export default function Footer() {
               color: 'var(--brand)', marginBottom: '1rem',
             }}>Services</p>
             <nav style={{ display: 'flex', flexDirection: 'column', gap: '0.6rem' }}>
-              {['Installation', 'Chimney Cleaning', 'Maintenance & Repairs'].map(s => (
-                <a key={s} href={serviceEnquiryLink(s)} target="_blank" rel="noopener noreferrer"
-                  style={{ fontSize: '0.9rem', transition: 'color 0.2s' }}
-                  onMouseEnter={e => (e.currentTarget.style.color = 'var(--brand)')}
-                  onMouseLeave={e => (e.currentTarget.style.color = 'rgba(255,255,255,0.7)')}>
-                  {s}
-                </a>
-              ))}
+              {[
+                { label: 'Installation',          href: serviceEnquiryLink('Installation'),          external: true  },
+                { label: 'Chimney Cleaning',      href: '/book',                                     external: false },
+                { label: 'Maintenance & Repairs', href: serviceEnquiryLink('Maintenance & Repairs'), external: true  },
+              ].map(s => {
+                const props = {
+                  style: { fontSize: '0.9rem', transition: 'color 0.2s' },
+                  onMouseEnter: (e: MouseEvent<HTMLElement>) => (e.currentTarget.style.color = 'var(--brand)'),
+                  onMouseLeave: (e: MouseEvent<HTMLElement>) => (e.currentTarget.style.color = 'rgba(255,255,255,0.7)'),
+                }
+                return s.external ? (
+                  <a key={s.label} href={s.href} target="_blank" rel="noopener noreferrer" {...props}>
+                    {s.label}
+                  </a>
+                ) : (
+                  <Link key={s.label} href={s.href} {...props}>
+                    {s.label}
+                  </Link>
+                )
+              })}
             </nav>
           </div>
 
@@ -130,7 +143,7 @@ export default function Footer() {
                 <span>Nairobi, Kenya</span>
               </div>
               {/* Phone call link (first) */}
-              <a href="tel:+254734070707" target="_blank" rel="noopener noreferrer"
+              <a href="tel:+254115265517" target="_blank" rel="noopener noreferrer"
                 style={{ display: 'flex', alignItems: 'center', gap: 10, color: 'rgba(255,255,255,0.7)', transition: 'color 0.2s' }}
                 onMouseEnter={e => (e.currentTarget.style.color = 'var(--brand)')}
                 onMouseLeave={e => (e.currentTarget.style.color = 'rgba(255,255,255,0.7)')}>
