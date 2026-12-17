@@ -20,7 +20,7 @@ export default function Footer() {
           {/* Brand */}
           <div>
             <div style={{ fontFamily: 'var(--font-display)', fontSize: '1.4rem', color: '#fff', marginBottom: '1rem' }}>
-              Rustic<span style={{ color: 'var(--brand)' }}>Glow</span>
+              Fire<span style={{ color: 'var(--brand)' }}>Fly</span>
             </div>
             <p style={{ fontSize: '0.9rem', lineHeight: 1.7, maxWidth: 260, marginBottom: '1.25rem' }}>
               East Africa&apos;s trusted source for premium woodstoves. We import, install and maintain. You just enjoy the warmth.
