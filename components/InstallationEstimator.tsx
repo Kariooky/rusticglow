@@ -50,7 +50,7 @@ export default function InstallationEstimator({ productName, productPrice, produ
 
   const siteUrl = 'https://rusticglow.business'
   const waMessage = [
-    `Hi Rustic Glow! I used the cost estimator for the ${productName}.`,
+    `Hi Firefly! I used the cost estimator for the ${productName}.`,
     ``,
     `My estimate:`,
     `• Flue length: ${len}m`,

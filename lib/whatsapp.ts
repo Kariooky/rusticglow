@@ -7,20 +7,20 @@ export function waLink(message: string): string {
 
 export function productEnquiryLink(productName: string, slug: string, price?: string): string {
   const productUrl = `${SITE_URL}/catalogue/${slug}`
-  const msg = `Hi Rustic Glow! I'm interested in the ${productName}${price ? ` (${price})` : ''}.\n\nProduct link: ${productUrl}\n\nCould you share more details and availability?`
+  const msg = `Hi Firefly! I'm interested in the ${productName}${price ? ` (${price})` : ''}.\n\nProduct link: ${productUrl}\n\nCould you share more details and availability?`
   return waLink(msg)
 }
 
 export function serviceEnquiryLink(service: string): string {
-  return waLink(`Hi Rustic Glow! I'd like to enquire about your ${service} service. Please share details and pricing.`)
+  return waLink(`Hi Firefly! I'd like to enquire about your ${service} service. Please share details and pricing.`)
 }
 
 export function generalEnquiryLink(): string {
-  return waLink("Hi Rustic Glow! I'd like to learn more about your woodstoves and services.")
+  return waLink("Hi Firefly! I'd like to learn more about your woodstoves and services.")
 }
 
 export function sizingEnquiryLink(): string {
-  return waLink("Hi Rustic Glow! I need help choosing the right woodstove for my space. Can you help?")
+  return waLink("Hi Firefly! I need help choosing the right woodstove for my space. Can you help?")
 }
 
 const BRAND_NAME = 'Firefly'

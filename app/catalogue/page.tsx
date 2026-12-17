@@ -4,7 +4,7 @@ import PageHeader from '@/components/PageHeader'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Stove Catalogue | Rustic Glow Kenya',
+  title: 'Stove Catalogue | Firefly Kenya',
   description: 'Browse our curated selection of premium woodstoves available in Kenya.',
 }
 

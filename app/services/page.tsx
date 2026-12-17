@@ -6,7 +6,7 @@ import CtaBanner from '@/components/CtaBanner'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Services | Rustic Glow Kenya',
+  title: 'Services | Firefly Kenya',
   description: 'Professional woodstove installation, chimney cleaning and maintenance across Kenya and East Africa.',
 }
 

@@ -45,7 +45,7 @@ export default function CalculatorClient({ products }: { products: Product[] }) 
 
   const siteUrl = 'https://rusticglow.business'
   const waMessage = selected ? [
-    `Hi Rustic Glow! I used the cost calculator on your website.`,
+    `Hi Firefly! I used the cost calculator on your website.`,
     ``,
     `My estimate:`,
     `• Stove: ${selected.name}`,
