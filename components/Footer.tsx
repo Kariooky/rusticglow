@@ -33,7 +33,7 @@ export default function Footer() {
 
             {/* Social links */}
             <div style={{ display: 'flex', gap: '0.75rem', marginTop: '1.5rem' }}>
-              <a href="https://www.instagram.com/rusticglow_ke?igsh=NjU4cHB1MjYwY3hq"
+              <a href="https://www.instagram.com/byfirefly_ke?cnvx=NjU4cHB1MjYwY3hq"
                 target="_blank" rel="noopener noreferrer"
                 aria-label="Instagram"
                 style={{
@@ -53,7 +53,7 @@ export default function Footer() {
                 }}>
                 <InstagramIcon />
               </a>
-              <a href="https://www.tiktok.com/@rusticglow_ke"
+              <a href="https://www.tiktok.com/@byfirefly_ke?_r=1&_t=ZS-9CJ7yTii6Ng"
                 target="_blank" rel="noopener noreferrer"
                 aria-label="TikTok"
                 style={{
@@ -180,14 +180,14 @@ export default function Footer() {
         }}>
           <span>© {new Date().getFullYear()} @The_Simoom. All rights reserved.</span>
           <div style={{ display: 'flex', alignItems: 'center', gap: '1rem' }}>
-            <a href="https://www.instagram.com/rusticglow_ke?igsh=NjU4cHB1MjYwY3hq"
+            <a href="https://www.instagram.com/byfirefly_ke?cnvx=NjU4cHB1MjYwY3hq"
               target="_blank" rel="noopener noreferrer"
               style={{ color: 'rgba(255,255,255,0.35)', transition: 'color 0.2s' }}
               onMouseEnter={e => (e.currentTarget.style.color = 'var(--brand)')}
               onMouseLeave={e => (e.currentTarget.style.color = 'rgba(255,255,255,0.35)')}>
-              @rusticglow_ke
+              @byfirefly_ke
             </a>
-            <span>rusticglow.business</span>
+            <span>fire-fly.site</span>
           </div>
         </div>
       </div>
